@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PHP 8.6 Changes and Migration Guide",
+  "description": "Reference for PHP 8.6.0: new features, functions and classes with executed examples, backward incompatible changes, deprecations and their replacements, per-extension changes, SAPI, INI, Windows and performance changes, and an 8.5 to 8.6 migration checklist. Sourced from the php-src php-8.6.0 tag (UPGRADING, NEWS, stub files) and implemented RFCs.",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": []
+}
